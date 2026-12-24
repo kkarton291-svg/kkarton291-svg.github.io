@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kkarton291_svg.twa",
+        "sha256_cert_fingerprints": ["25:51:C2:CC:9A:F1:8B:48:3B:B2:06:5A:FE:1A:11:C8:40:81:1E:63:CA:CD:09:F8:91:28:58:DE:F9:AD:3C:70"]
+      }
+    }]
